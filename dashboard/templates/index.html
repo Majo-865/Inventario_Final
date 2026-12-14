@@ -5,29 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="style.sheet" href="{% static 'estilos/style.css' %}">
+    <link rel="stylesheet" href="{% static 'estilos/style.css' %}">
+
+    <!--ESTA PÁGINA ES PARA LA BASE DE DATOS. YA CREEÉ UNA VISTA PARA INICIO_SESION, QUE SE ENCUENTRA EN INIT.HTML.
+    LOS ARCHIVOS INIT.JS, INIT.CSS SON LOS QUE TIENEN LA LÓGICA Y LOS ESTILOS DE INIT.HTML. EN EL NAVEGADOR
+    SE MOSTRARÁ PRIMERO LA VISTA DE INICIO_SESIÓN, COMO CORRESPONDE. SI EN ELGÚN MOMENTO NECESITAN CAMBIARLA, INVIERTAN EL
+    ORDEN EN VIEWS.PY TEMPORALEMNTE PARA VER LA PÁGINA DE BASES DE DATOS PRIMERO. -->
+    
 </head>
 <body>
-    <!-- HTML PARA INICIO DE SESIÓN-->
-    <h2>Iniciar sesión</h2>
-
-  <form id="loginForm">
-    <label for="usuario">Usuario:</label>
-    <input type="text" id="usuario" required />
-
-    <label for="contraseña">Contraseña:</label>
-    <input type="password" id="contraseña" required />
-
-    <button type="submit">Entrar</button>
-  </form>
-
-  <p id="mensaje"></p>
 
 
 
 
-    <script src="{% static 'funciones/init.js' %}"></script>
-    <script src="{% static 'funciones/script' %}"></script>
-
+      <script src="{% static 'funciones/script.js' %}"></script>
 </body>
 </html>
